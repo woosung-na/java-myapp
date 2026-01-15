@@ -1,0 +1,11 @@
+server:
+  port: 9090
+
+developer:
+  owner:
+    name: k8s-user
+    role: cloud-export
+    level: c13
+  team:
+    position: cloud
+    detail: "3 class"

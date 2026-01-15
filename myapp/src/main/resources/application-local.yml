@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+developer:
+  owner:
+    name: dev-user
+    role: developer
+    level: student
+  team:
+    position: skala2
+    detail: "class3"
